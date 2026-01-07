@@ -1,0 +1,3 @@
+comit from git bash 
+this my fiest gitbash push
+hello git
